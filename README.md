@@ -6,9 +6,11 @@ Cognoms - Lavín García
 Classe - 1r A
 Modalitat - Tecnològic
 
-Presentació:
+ıllıllı 🅟🅡🅔🅢🅔🅝🅣🅐🅒🅘🅞 ıllıllı
 M'agrada aprendre coses noves i em vindria de gust treure una bona nota a aquesta assignatura!!! :V
 
-![alt text](image.png)
+ıllıllı 🅟🅡🅞🅖🅡🅐🅜🅔🅢 ıllıllı
+1.Mastermind
 
-![alt text](image-1.png)
+
+![alt text](image.png)
