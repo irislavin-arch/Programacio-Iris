@@ -1,10 +1,13 @@
 # 🦄Programacio-Iris™︎🦄
 Projectes de l'assignatura de primer de Batxillerat - El Calamot.
 
-Nom - Iris
-Cognoms - Lavín García
-Classe - 1r A
-Modalitat - Tecnològic
+✿ 𝓝𝓸𝓶✿ - Iris
+
+✿ 𝓒𝓸𝓰𝓷𝓸𝓶𝓼✿ - Lavín García
+
+✿ 𝓒𝓵𝓪𝓼𝓼𝓮✿ - 1r A
+
+✿ 𝓜𝓸𝓭𝓪𝓵𝓲𝓽𝓪𝓽✿ - Tecnològic
 
 ⋆｡°✩ 🅟🅡🅔🅢🅔🅝🅣🅐🅒🅘🅞✩°｡⋆
 
