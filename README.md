@@ -7,9 +7,11 @@ Classe - 1r A
 Modalitat - Tecnològic
 
 ıllıllı 🅟🅡🅔🅢🅔🅝🅣🅐🅒🅘🅞 ıllıllı
+
 M'agrada aprendre coses noves i em vindria de gust treure una bona nota a aquesta assignatura!!! :V
 
 ıllıllı 🅟🅡🅞🅖🅡🅐🅜🅔🅢 ıllıllı
+
 1.Mastermind
 
 
