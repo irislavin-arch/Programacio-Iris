@@ -9,9 +9,13 @@ Projectes de l'assignatura de primer de Batxillerat - El Calamot.
 
 ✿ 𝓜𝓸𝓭𝓪𝓵𝓲𝓽𝓪𝓽✿ - Tecnològic
 
+
+
 ⋆｡°✩ 🅟🅡🅔🅢🅔🅝🅣🅐🅒🅘🅞✩°｡⋆
 
 M'agrada aprendre coses noves i em vindria de gust treure una bona nota a aquesta assignatura!!! :V
+
+
 
 ⋆｡°✩ 🅟🅡🅞🅖🅡🅐🅜🅔🅢 ✩°｡⋆
 
